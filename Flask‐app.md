@@ -1,0 +1,1 @@
+This page will be used to explain what a flask application is
