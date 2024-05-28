@@ -1,0 +1,1 @@
+This page will be used to redirect to all the algorithms logic
